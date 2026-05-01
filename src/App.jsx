@@ -211,10 +211,10 @@ export default function App() {
 
   return (
     <div className="app">
-      {// SPACE VIDEOS (ambient background layer)}
+      {/* SPACE VIDEOS (ambient background layer) */}
       <BackgroundVideos />
 
-      {// TOPBAR}
+      {/* TOPBAR */}
       <header
         className={`topbar ${isTimeline ? 'topbar--timeline' : ''} ${isTimeline && topbarStacked ? 'topbar--stacked' : ''}`}
       >
@@ -344,7 +344,7 @@ export default function App() {
         </div>
       </header>
 
-      {// SEARCH BANNER}
+      {/* SEARCH BANNER */}
       {!isAdmin && (searchInfo || searchError) && (
         <div
           className={`global-banner ${searchError ? 'global-banner--error' : 'global-banner--info'}`}
@@ -354,7 +354,7 @@ export default function App() {
         </div>
       )}
 
-      {// NAV DRAWER}
+      {/* NAV DRAWER */}
       <nav ref={navDrawerRef} className={`nav-drawer ${menuOpen ? 'nav-drawer--open' : ''}`}>
         <button className="nav-item" onClick={() => handleNavClick('/')} type="button">
           <span className="nav-icon-wrap">
@@ -416,7 +416,7 @@ export default function App() {
         </button>
       </nav>
 
-      {// MAIN CONTENT}
+      {/* MAIN CONTENT */}
       <main
         className={`main ${isTimeline ? 'main--timeline' : ''} ${isAbout ? 'main--about' : ''} ${isAdmin ? 'main--admin' : ''} ${isBirthday ? 'main--birthday' : ''}`}
       >
@@ -440,7 +440,7 @@ export default function App() {
         </Routes>
       </main>
 
-      {// FOOTER}
+      {/* FOOTER */}
       <footer className="footer">
         <span className="footer-copy">© {new Date().getFullYear()} Space Weather History</span>
         <span className="footer-divider">·</span>
