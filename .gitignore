@@ -44,5 +44,8 @@ admin.js
 database.js
 hash-password.js
 
+
 # Docs not needed in production repo
 README-HANDOFF.md
+
+package-lock.json

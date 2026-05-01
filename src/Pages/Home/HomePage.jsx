@@ -272,7 +272,7 @@ export default function HomePage({
         </>
       )}
 
-      {// Event Detail Overlay}
+      {/* Event Detail Overlay */}
       {selectedEvent && !showMediaOverlay && (
         <EventDetailOverlay
           event={selectedEvent}
@@ -281,7 +281,7 @@ export default function HomePage({
         />
       )}
 
-      {// Media / Newspaper Overlay}
+      {/* Media / Newspaper Overlay */}
       {selectedEvent && showMediaOverlay && (
         <MediaOverlay
           event={selectedEvent}
